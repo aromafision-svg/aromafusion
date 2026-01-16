@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aromafusion | Wear Your Mood</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #f6c1cc, #fff1d6);
+      color: #2c2c2c;
+    }
+    header {
+      text-align: center;
+      padding: 70px 20px;
+    }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.2rem;
+      margin: 0;
+      letter-spacing: 2px;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+      font-weight: 400;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .card {
+      background: #ffffffdd;
+      border-radius: 22px;
+      padding: 35px;
+      margin-bottom: 35px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+    }
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+    .product {
+      background: #fff5f7;
+      border-radius: 18px;
+      padding: 22px;
+      text-align: center;
+    }
+    .product img {
+      width: 100%;
+      border-radius: 14px;
+      margin-bottom: 12px;
+    }
+    .price {
+      font-weight: 600;
+      margin-top: 5px;
+    }
+    .cta {
+      text-align: center;
+      margin-top: 25px;
+    }
+    .cta a {
+      display: inline-block;
+      padding: 14px 32px;
+      background: linear-gradient(135deg, #ff6f91, #ff9671);
+      color: white;
+      text-decoration: none;
+      border-radius: 40px;
+      font-weight: 600;
+    }
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      padding: 14px 20px;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    footer {
+      text-align: center;
+      padding: 22px;
+      font-size: 0.9rem;
+      background: #fff;
+    }
+  </style>
+</head>
+<body><header>
+  <h1>Aromafusion</h1>
+  <p>Wear Your Mood | Unisex Fashion Brand</p>
+</header><section class="card">
+  <h2>About Us</h2>
+  <p style="text-align:center;">
+    Aromafusion is a modern unisex fashion brand inspired by moods, emotions, and effortless luxury.
+    We create timeless styles for him & her — minimal, confident, and comfortable.
+  </p>
+</section><section class="card">
+  <h2>Our Collection</h2>
+  <div class="products-grid">
+    <div class="product">
+      <img src="https://via.placeholder.com/300x350" alt="Oversized T-Shirt">
+      Oversized T-Shirts
+      <div class="price">₹999</div>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/300x350" alt="Co-Ord Set">
+      Co-Ord Sets
+      <div class="price">₹1,999</div>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/300x350" alt="Casual Tops">
+      Casual Tops
+      <div class="price">₹1,199</div>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/300x350" alt="Streetwear">
+      Streetwear Essentials
+      <div class="price">₹1,499</div>
+    </div>
+  </div>
+</section><section class="card">
+  <h2>Order Now</h2>
+  <p style="text-align:center;">DM us on Instagram or WhatsApp to place your order</p>
+  <div class="cta">
+    <a href="https://instagram.com" target="_blank">Visit Instagram</a>
+  </div>
+</section><a class="whatsapp" href="https://wa.me/91XXXXXXXXXX" target="_blank">WhatsApp Order</a>
+
+<footer>
+  © 2026 Aromafusion | All Rights Reserved
+</footer></body>
+</html>
